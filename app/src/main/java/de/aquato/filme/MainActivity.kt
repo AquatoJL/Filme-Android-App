@@ -29,6 +29,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
 import de.aquato.filme.data.InternetArchiveProvider
 import de.aquato.filme.data.JsonMovieProvider
@@ -117,7 +118,7 @@ private fun FilmeApp() {
                 TopAppBar(
                     title = {
                         Column {
-                            Text("FILMWELT", fontWeight = FontWeight.Black, letterSpacing = androidx.compose.ui.unit.sp(1.8))
+                            Text("FILMWELT", fontWeight = FontWeight.Black, letterSpacing = 1.8.sp)
                             Text(if (selectedTab == 0) "Dein Kino für unterwegs" else "Verwalte deine Kataloge", style = MaterialTheme.typography.labelSmall, color = Muted)
                         }
                     },
@@ -162,7 +163,7 @@ private fun FilmeApp() {
                                     .padding(20.dp)
                             ) {
                                 Column {
-                                    Text("DEIN NÄCHSTER FILMABEND", color = Color(0xFFFFB18F), style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, letterSpacing = androidx.compose.ui.unit.sp(1.2))
+                                    Text("DEIN NÄCHSTER FILMABEND", color = Color(0xFFFFB18F), style = MaterialTheme.typography.labelSmall, fontWeight = FontWeight.Bold, letterSpacing = 1.2.sp)
                                     Spacer(Modifier.height(8.dp))
                                     Text("Finde Filme.\nFinde dein Kino.", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.ExtraBold, color = Color.White)
                                     Spacer(Modifier.height(7.dp))
