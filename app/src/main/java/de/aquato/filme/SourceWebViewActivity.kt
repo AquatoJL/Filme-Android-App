@@ -23,6 +23,7 @@ import java.net.URI
 // HIER DIE START-URL EINTRAGEN:
 private const val SOURCE_START_URL = "https://example.org"
 
+@OptIn(ExperimentalMaterial3Api::class)
 class SourceWebViewActivity : ComponentActivity() {
     @SuppressLint("SetJavaScriptEnabled")
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -97,10 +98,4 @@ class SourceWebViewActivity : ComponentActivity() {
         uri.scheme.equals("https", ignoreCase = true) && !uri.host.isNullOrBlank()
     }.getOrDefault(false)
 
-    @Deprecated("Deprecated in Android")
-    override fun onBackPressed() {
-        setContentView(android.view.View(this))
-        finish()
-        super.onBackPressed()
-    }
 }
