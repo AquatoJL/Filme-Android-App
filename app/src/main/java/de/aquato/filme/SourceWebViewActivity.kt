@@ -37,9 +37,10 @@ class SourceWebViewActivity : ComponentActivity() {
 
         setContent {
             var webView by remember { mutableStateOf<WebView?>(null) }
+            var canGoBack by remember { mutableStateOf(false) }
             var pageTitle by remember { mutableStateOf("Filmquelle") }
 
-            BackHandler(enabled = webView?.canGoBack() == true) {
+            BackHandler(enabled = canGoBack) {
                 webView?.goBack()
             }
 
@@ -77,6 +78,10 @@ class SourceWebViewActivity : ComponentActivity() {
                                     }
                                 }
                                 webViewClient = object : WebViewClient() {
+                                    override fun onPageFinished(view: WebView?, url: String?) {
+                                        canGoBack = view?.canGoBack() == true
+                                    }
+
                                     override fun shouldOverrideUrlLoading(
                                         view: WebView?,
                                         request: WebResourceRequest?
