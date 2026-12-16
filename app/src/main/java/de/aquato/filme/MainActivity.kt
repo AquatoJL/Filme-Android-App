@@ -18,6 +18,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
+import androidx.compose.material.icons.filled.Public
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -123,6 +124,9 @@ private fun FilmeApp() {
                         }
                     },
                     actions = {
+                        IconButton(onClick = { context.startActivity(Intent(context, SourceWebViewActivity::class.java)) }) {
+                            Icon(Icons.Default.Public, contentDescription = "Webquelle öffnen", tint = Color.White)
+                        }
                         IconButton(onClick = { selectedTab = 1 }) {
                             Icon(Icons.Default.Settings, contentDescription = "Quellen", tint = Color.White)
                         }
