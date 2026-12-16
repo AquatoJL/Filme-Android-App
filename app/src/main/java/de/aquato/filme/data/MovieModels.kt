@@ -6,7 +6,8 @@ data class Movie(
     val year: Int? = null,
     val overview: String = "",
     val posterUrl: String? = null,
-    val providerName: String
+    val providerName: String,
+    val detailUrl: String? = null
 )
 
 data class ProviderConfig(
