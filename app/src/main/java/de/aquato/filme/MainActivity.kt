@@ -1,6 +1,8 @@
 package de.aquato.filme
 
 import android.os.Bundle
+import android.content.Intent
+import android.net.Uri
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.foundation.layout.*
@@ -14,11 +16,13 @@ import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
+import androidx.compose.foundation.clickable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import de.aquato.filme.data.JsonMovieProvider
+import de.aquato.filme.data.InternetArchiveProvider
 import de.aquato.filme.data.Movie
 import de.aquato.filme.data.ProviderConfig
 import de.aquato.filme.data.ProviderStorage
@@ -55,23 +59,19 @@ private fun FilmeApp() {
     fun searchMovies() {
         if (query.isBlank() || isSearching) return
         val activeProviders = providers.filter { it.enabled }
-        if (activeProviders.isEmpty()) {
-            searchResults = emptyList()
-            searchMessage = "Keine aktiven Quellen. Füge zuerst eine API-/Feed-Quelle hinzu."
-            return
-        }
         isSearching = true
         searchResults = emptyList()
-        searchMessage = "Suche läuft …"
+        searchMessage = "Suche im Internet Archive und in deinen eigenen Quellen …"
         scope.launch {
             val found = mutableListOf<Movie>()
             val errors = mutableListOf<String>()
+            runCatching { InternetArchiveProvider.search(query.trim()) }
+                .onSuccess { found.addAll(it) }
+                .onFailure { error -> errors.add("Internet Archive: ${error.message ?: "Unbekannter Fehler"}") }
             activeProviders.forEach { provider ->
                 runCatching { JsonMovieProvider.search(provider, query.trim()) }
                     .onSuccess { found.addAll(it) }
-                    .onFailure { error ->
-                        errors.add("${provider.displayName}: ${error.message ?: "Unbekannter Fehler"}")
-                    }
+                    .onFailure { error -> errors.add("${provider.displayName}: ${error.message ?: "Unbekannter Fehler"}") }
             }
             searchResults = found.distinctBy { "${it.providerName}:${it.id}" }
             searchMessage = when {
@@ -123,7 +123,7 @@ private fun FilmeApp() {
             if (selectedTab == 0) {
                 Column(Modifier.fillMaxSize().padding(padding).padding(16.dp)) {
                     Text("Filme entdecken", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
-                    Text("Suche über alle aktivierten Filmkataloge.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("Suche im kostenlosen Internet Archive und in deinen eigenen Filmkatalogen.", color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Spacer(Modifier.height(18.dp))
                     OutlinedTextField(
                         value = query,
@@ -175,7 +175,7 @@ private fun FilmeApp() {
                         value = providerUrl,
                         onValueChange = { providerUrl = it; validationMessage = null },
                         modifier = Modifier.fillMaxWidth(),
-                        label = { Text("API-/Feed-Basis-URL (HTTPS)") },
+                        label = { Text("API-Basis-URL (HTTPS)") },
                         singleLine = true,
                         placeholder = { Text("https://api.beispiel.de") }
                     )
@@ -273,8 +273,13 @@ private fun FilmeApp() {
 
 @Composable
 private fun MovieCard(movie: Movie) {
+    val context = LocalContext.current
     Card(
-        modifier = Modifier.fillMaxWidth(),
+        modifier = Modifier.fillMaxWidth().then(
+            if (movie.detailUrl != null) Modifier.clickable {
+                context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(movie.detailUrl)))
+            } else Modifier
+        ),
         shape = RoundedCornerShape(18.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
     ) {
