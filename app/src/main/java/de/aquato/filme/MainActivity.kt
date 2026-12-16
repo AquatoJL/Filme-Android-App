@@ -8,15 +8,20 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import de.aquato.filme.data.Movie
+import de.aquato.filme.data.ProviderConfig
+import de.aquato.filme.data.ProviderStorage
+import java.util.UUID
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -28,16 +33,25 @@ class MainActivity : ComponentActivity() {
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun FilmeApp() {
+    val context = LocalContext.current
     var query by remember { mutableStateOf("") }
     var selectedTab by remember { mutableStateOf(0) }
     var providerUrl by remember { mutableStateOf("") }
     var providerName by remember { mutableStateOf("") }
+    var validationMessage by remember { mutableStateOf<String?>(null) }
+    var providers by remember { mutableStateOf(ProviderStorage.load(context)) }
+
     val sampleMovies = remember {
         listOf(
             Movie("demo-1", "Beispiel: Interstellar", 2014, "Demo-Eintrag – hier erscheinen später Ergebnisse angebundener Filmkataloge.", providerName = "Demo"),
             Movie("demo-2", "Beispiel: The Dark Knight", 2008, "Demo-Eintrag – noch ist keine Filmquelle verbunden.", providerName = "Demo"),
             Movie("demo-3", "Beispiel: Dune", 2021, "Demo-Eintrag – die Suche wird mit autorisierten Quellen verbunden.", providerName = "Demo")
         )
+    }
+
+    fun persist(updated: List<ProviderConfig>) {
+        providers = updated
+        ProviderStorage.save(context, updated)
     }
 
     MaterialTheme(
@@ -61,18 +75,10 @@ private fun FilmeApp() {
             },
             bottomBar = {
                 NavigationBar {
-                    NavigationBarItem(
-                        selected = selectedTab == 0,
-                        onClick = { selectedTab = 0 },
-                        icon = { Icon(Icons.Default.Search, contentDescription = null) },
-                        label = { Text("Entdecken") }
-                    )
-                    NavigationBarItem(
-                        selected = selectedTab == 1,
-                        onClick = { selectedTab = 1 },
-                        icon = { Icon(Icons.Default.Settings, contentDescription = null) },
-                        label = { Text("Quellen") }
-                    )
+                    NavigationBarItem(selected = selectedTab == 0, onClick = { selectedTab = 0 },
+                        icon = { Icon(Icons.Default.Search, contentDescription = null) }, label = { Text("Entdecken") })
+                    NavigationBarItem(selected = selectedTab == 1, onClick = { selectedTab = 1 },
+                        icon = { Icon(Icons.Default.Settings, contentDescription = null) }, label = { Text("Quellen") })
                 }
             }
         ) { padding ->
@@ -82,11 +88,8 @@ private fun FilmeApp() {
                     Text("Suche über deine verbundenen Filmkataloge.", color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Spacer(Modifier.height(18.dp))
                     OutlinedTextField(
-                        value = query,
-                        onValueChange = { query = it },
-                        modifier = Modifier.fillMaxWidth(),
-                        singleLine = true,
-                        label = { Text("Filmtitel suchen") },
+                        value = query, onValueChange = { query = it }, modifier = Modifier.fillMaxWidth(),
+                        singleLine = true, label = { Text("Filmtitel suchen") },
                         leadingIcon = { Icon(Icons.Default.Search, contentDescription = null) },
                         shape = RoundedCornerShape(16.dp)
                     )
@@ -102,21 +105,86 @@ private fun FilmeApp() {
             } else {
                 Column(Modifier.fillMaxSize().padding(padding).padding(16.dp)) {
                     Text("Filmquellen", style = MaterialTheme.typography.headlineMedium, fontWeight = FontWeight.Bold)
-                    Text("Hier kannst du später autorisierte Katalog-APIs und Feeds konfigurieren.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text("Speichere hier die Basis-Adressen deiner autorisierten Filmkataloge.",
+                        color = MaterialTheme.colorScheme.onSurfaceVariant)
                     Spacer(Modifier.height(18.dp))
-                    OutlinedTextField(providerName, { providerName = it }, Modifier.fillMaxWidth(), label = { Text("Anzeigename") }, singleLine = true)
+                    OutlinedTextField(
+                        value = providerName, onValueChange = { providerName = it; validationMessage = null },
+                        modifier = Modifier.fillMaxWidth(), label = { Text("Anzeigename") }, singleLine = true
+                    )
                     Spacer(Modifier.height(10.dp))
-                    OutlinedTextField(providerUrl, { providerUrl = it }, Modifier.fillMaxWidth(), label = { Text("API-/Feed-Basis-URL") }, singleLine = true)
+                    OutlinedTextField(
+                        value = providerUrl, onValueChange = { providerUrl = it; validationMessage = null },
+                        modifier = Modifier.fillMaxWidth(), label = { Text("API-/Feed-Basis-URL (HTTPS)") },
+                        singleLine = true, placeholder = { Text("https://api.beispiel.de") }
+                    )
                     Spacer(Modifier.height(12.dp))
                     Button(
-                        onClick = { /* Persist provider after a concrete supported API adapter exists. */ },
-                        enabled = providerName.isNotBlank() && providerUrl.startsWith("https://"),
+                        onClick = {
+                            val normalizedUrl = ProviderStorage.normalizeHttpsUrl(providerUrl)
+                            when {
+                                providerName.isBlank() -> validationMessage = "Bitte einen Anzeigenamen eingeben."
+                                normalizedUrl == null -> validationMessage = "Bitte eine gültige HTTPS-Adresse mit Hostnamen eingeben."
+                                providers.any { it.baseUrl.equals(normalizedUrl, ignoreCase = true) } ->
+                                    validationMessage = "Diese Adresse ist bereits gespeichert."
+                                else -> {
+                                    persist(providers + ProviderConfig(UUID.randomUUID().toString(), providerName.trim(), normalizedUrl))
+                                    providerName = ""
+                                    providerUrl = ""
+                                    validationMessage = "Quelle wurde auf diesem Gerät gespeichert."
+                                }
+                            }
+                        },
+                        enabled = providerName.isNotBlank() && providerUrl.isNotBlank(),
                         modifier = Modifier.fillMaxWidth()
-                    ) { Text("Quelle vormerken") }
-                    Spacer(Modifier.height(12.dp))
-                    Text("Noch keine Quellen verbunden.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    ) { Text("Quelle speichern") }
+
+                    validationMessage?.let {
+                        Spacer(Modifier.height(8.dp))
+                        Text(it, color = MaterialTheme.colorScheme.primary, style = MaterialTheme.typography.bodySmall)
+                    }
+
+                    Spacer(Modifier.height(20.dp))
+                    Text("Gespeicherte Quellen (${providers.size})", style = MaterialTheme.typography.titleMedium)
                     Spacer(Modifier.height(8.dp))
-                    Text("Hinweis: Eine Domain allein liefert noch keine Suchlogik. Jede Quelle benötigt eine dokumentierte API oder einen autorisierten Feed samt passendem Adapter.")
+                    if (providers.isEmpty()) {
+                        Text("Noch keine Quellen gespeichert.", color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    } else {
+                        LazyColumn(
+                            modifier = Modifier.weight(1f, fill = false),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            items(providers, key = { it.id }) { provider ->
+                                Card(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
+                                ) {
+                                    Row(Modifier.fillMaxWidth().padding(12.dp), verticalAlignment = Alignment.CenterVertically) {
+                                        Column(Modifier.weight(1f)) {
+                                            Text(provider.displayName, fontWeight = FontWeight.SemiBold)
+                                            Text(provider.baseUrl, style = MaterialTheme.typography.bodySmall,
+                                                color = MaterialTheme.colorScheme.onSurfaceVariant)
+                                            Text(if (provider.enabled) "Aktiv" else "Deaktiviert",
+                                                style = MaterialTheme.typography.labelSmall,
+                                                color = MaterialTheme.colorScheme.primary)
+                                        }
+                                        Switch(checked = provider.enabled, onCheckedChange = { enabled ->
+                                            persist(providers.map { if (it.id == provider.id) it.copy(enabled = enabled) else it })
+                                        })
+                                        IconButton(onClick = { persist(providers.filterNot { it.id == provider.id }) }) {
+                                            Icon(Icons.Default.Delete, contentDescription = "Quelle löschen")
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    Spacer(Modifier.height(12.dp))
+                    Text(
+                        "Wichtig: Das Speichern einer Domain verbindet noch keine Filmsuche. Dafür braucht jede Quelle eine dokumentierte API oder einen autorisierten Feed und einen passenden Adapter.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
                 }
             }
         }
@@ -126,18 +194,13 @@ private fun FilmeApp() {
 @Composable
 private fun MovieCard(movie: Movie) {
     Card(
-        modifier = Modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(18.dp),
+        modifier = Modifier.fillMaxWidth(), shape = RoundedCornerShape(18.dp),
         colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surface)
     ) {
-        Row(
-            modifier = Modifier.fillMaxWidth().padding(16.dp),
-            verticalAlignment = Alignment.CenterVertically
-        ) {
+        Row(Modifier.fillMaxWidth().padding(16.dp), verticalAlignment = Alignment.CenterVertically) {
             Surface(
                 modifier = Modifier.size(width = 64.dp, height = 88.dp),
-                shape = RoundedCornerShape(10.dp),
-                color = MaterialTheme.colorScheme.surfaceVariant
+                shape = RoundedCornerShape(10.dp), color = MaterialTheme.colorScheme.surfaceVariant
             ) {
                 Box(contentAlignment = Alignment.Center) {
                     Icon(Icons.Default.Search, contentDescription = null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
