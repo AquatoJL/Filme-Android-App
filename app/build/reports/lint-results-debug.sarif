@@ -1,0 +1,398 @@
+{
+    "$schema" : "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+    "version" : "2.1.0",
+    "runs" : [
+        {
+            "tool": {
+                "driver": {
+                    "name": "Android Lint",
+                    "fullName": "Android Lint (in gradle)",
+                    "version": "9.5.3",
+                    "semanticVersion": "9.5.3",
+                    "organization": "Google",
+                    "informationUri": "https://developer.android.com/studio/write/lint",
+                    "fullDescription": {
+                        "text": "Static analysis originally for Android source code but now performing general analysis"
+                    },
+                    "language": "en-US",
+                    "rules": [
+                        {
+                            "id": "AndroidGradlePluginVersion",
+                            "shortDescription": {
+                                "text": "Obsolete Android Gradle Plugin Version"
+                            },
+                            "fullDescription": {
+                                "text": "This detector looks for usage of the Android Gradle Plugin where the version you are using is not the current stable release. Using older versions is fine, and there are cases where you deliberately want to stick with an older version. However, you may simply not be aware that a more recent version is available, and that is what this lint check helps find."
+                            },
+                            "defaultConfiguration": {
+                                "level": "warning",
+                                "rank": 70
+                            },
+                            "properties": {
+                                "tags": [
+                                    "Correctness"
+                                ]
+                            }
+                        },
+                        {
+                            "id": "MissingApplicationIcon",
+                            "shortDescription": {
+                                "text": "Missing application icon"
+                            },
+                            "fullDescription": {
+                                "text": "You should set an icon for the application as whole because there is no default. This attribute must be set as a reference to a drawable resource containing the image (for example @drawable/icon).",
+                                "markdown": "You should set an icon for the application as whole because there is no default. This attribute must be set as a reference to a drawable resource containing the image (for example `@drawable/icon`)."
+                            },
+                            "defaultConfiguration": {
+                                "level": "warning",
+                                "rank": 60
+                            },
+                            "properties": {
+                                "tags": [
+                                    "Icons",
+                                    "Usability"
+                                ]
+                            }
+                        },
+                        {
+                            "id": "UseKtx",
+                            "shortDescription": {
+                                "text": "Use KTX extension function"
+                            },
+                            "fullDescription": {
+                                "text": "The Android KTX libraries decorates the Android platform SDK as well as various libraries with more convenient extension functions available from Kotlin, allowing you to use default parameters, named parameters, and more."
+                            },
+                            "defaultConfiguration": {
+                                "level": "warning",
+                                "rank": 50
+                            },
+                            "properties": {
+                                "tags": [
+                                    "Productivity"
+                                ]
+                            }
+                        }
+                    ]
+                }
+            },
+            "originalUriBaseIds": {
+                "%SRCROOT%": {
+                    "uri": "file:///C:/Users/lehmanjo/AndroidStudioProjects/Filme-Android-App/"
+                }
+            },
+            "results": [
+                {
+                    "ruleId": "AndroidGradlePluginVersion",
+                    "ruleIndex": 0,
+                    "message": {
+                        "text": "A newer version of Gradle than 9.6.0 is available: 9.9.4"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "gradle/wrapper/gradle-wrapper.properties"
+                                },
+                                "region": {
+                                    "startLine": 3,
+                                    "startColumn": 17,
+                                    "endLine": 3,
+                                    "endColumn": 80,
+                                    "charOffset": 81,
+                                    "charLength": 63,
+                                    "snippet": {
+                                        "text": "https\\://services.gradle.org/distributions/gradle-9.6.0-bin.zip"
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 1,
+                                    "endLine": 6,
+                                    "snippet": {
+                                        "text": "distributionBase=GRADLE_USER_HOME\ndistributionPath=wrapper/dists\ndistributionUrl=https\\://services.gradle.org/distributions/gradle-9.6.0-bin.zip\nnetworkTimeout=10000\nretries=0\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "fixes": [
+                        {
+                            "description": {
+                                "text": "Update to 9.9.4"
+                            },
+                            "artifactChanges": [
+                                {
+                                    "artifactLocation": {
+                                        "uriBaseId": "%SRCROOT%",
+                                        "uri": "gradle/wrapper/gradle-wrapper.properties"
+                                    },
+                                    "replacements": [
+                                        {
+                                            "deletedRegion": {
+                                                "startLine": 3,
+                                                "startColumn": 67,
+                                                "charOffset": 131,
+                                                "endLine": 3,
+                                                "endColumn": 72,
+                                                "charLength": 5
+                                            },
+                                            "insertedContent": {
+                                                "text": "9.9.4"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "f432da114eda1530"
+                    }
+                },
+                {
+                    "ruleId": "MissingApplicationIcon",
+                    "ruleIndex": 1,
+                    "message": {
+                        "text": "Should explicitly set android:icon, there is no default",
+                        "markdown": "Should explicitly set `android:icon`, there is no default"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/main/AndroidManifest.xml"
+                                },
+                                "region": {
+                                    "startLine": 3,
+                                    "startColumn": 6,
+                                    "endLine": 3,
+                                    "endColumn": 17,
+                                    "charOffset": 144,
+                                    "charLength": 11,
+                                    "snippet": {
+                                        "text": "application"
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 1,
+                                    "endLine": 6,
+                                    "snippet": {
+                                        "text": "<manifest xmlns:android=\"http://schemas.android.com/apk/res/android\">\r\n    <uses-permission android:name=\"android.permission.INTERNET\" />\r\n    <application\r\n        android:allowBackup=\"true\"\r\n        android:label=\"Filme\"\r\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "fixes": [
+                        {
+                            "description": {
+                                "text": "Set icon"
+                            },
+                            "artifactChanges": [
+                                {
+                                    "artifactLocation": {
+                                        "uriBaseId": "%SRCROOT%",
+                                        "uri": "app/src/main/AndroidManifest.xml"
+                                    },
+                                    "replacements": [
+                                        {
+                                            "deletedRegion": {
+                                                "startLine": 5,
+                                                "startColumn": 9,
+                                                "charOffset": 201
+                                            },
+                                            "insertedContent": {
+                                                "text": "android:icon=\"@mipmap/\" "
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "63d2e7328e0a2cce"
+                    }
+                },
+                {
+                    "ruleId": "UseKtx",
+                    "ruleIndex": 2,
+                    "message": {
+                        "text": "Use the KTX extension function String.toUri instead?",
+                        "markdown": "Use the KTX extension function `String.toUri` instead?"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/main/java/de/aquato/filme/MainActivity.kt"
+                                },
+                                "region": {
+                                    "startLine": 320,
+                                    "startColumn": 89,
+                                    "endLine": 320,
+                                    "endColumn": 102,
+                                    "charOffset": 17931,
+                                    "charLength": 13,
+                                    "snippet": {
+                                        "text": "Uri.parse(it)"
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 318,
+                                    "endLine": 323,
+                                    "snippet": {
+                                        "text": "            .background(Panel)\n            .clickable(enabled = movie.detailUrl != null) {\n                movie.detailUrl?.let { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(it))) }\n            }\n    ) {\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "fixes": [
+                        {
+                            "description": {
+                                "text": "Replace with the toUri extension function"
+                            },
+                            "artifactChanges": [
+                                {
+                                    "artifactLocation": {
+                                        "uriBaseId": "%SRCROOT%",
+                                        "uri": "app/src/main/java/de/aquato/filme/MainActivity.kt"
+                                    },
+                                    "replacements": [
+                                        {
+                                            "deletedRegion": {
+                                                "startLine": 320,
+                                                "startColumn": 89,
+                                                "charOffset": 17931,
+                                                "endLine": 320,
+                                                "endColumn": 102,
+                                                "charLength": 13
+                                            },
+                                            "insertedContent": {
+                                                "text": "it.toUri()"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "b7657c69edf278f4"
+                    }
+                },
+                {
+                    "ruleId": "UseKtx",
+                    "ruleIndex": 2,
+                    "message": {
+                        "text": "Use the KTX extension function SharedPreferences.edit instead?",
+                        "markdown": "Use the KTX extension function `SharedPreferences.edit` instead?"
+                    },
+                    "locations": [
+                        {
+                            "physicalLocation": {
+                                "artifactLocation": {
+                                    "uriBaseId": "%SRCROOT%",
+                                    "uri": "app/src/main/java/de/aquato/filme/data/ProviderStorage.kt"
+                                },
+                                "region": {
+                                    "startLine": 40,
+                                    "startColumn": 9,
+                                    "endLine": 41,
+                                    "endColumn": 20,
+                                    "charOffset": 1444,
+                                    "charLength": 82,
+                                    "snippet": {
+                                        "text": "context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)\n            .edit()"
+                                    }
+                                },
+                                "contextRegion": {
+                                    "startLine": 38,
+                                    "endLine": 44,
+                                    "snippet": {
+                                        "text": "                .put(\"enabled\", provider.enabled))\n        }\n        context.getSharedPreferences(PREFS_NAME, Context.MODE_PRIVATE)\n            .edit().putString(KEY_PROVIDERS, array.toString()).apply()\n    }\n\n"
+                                    }
+                                }
+                            }
+                        }
+                    ],
+                    "fixes": [
+                        {
+                            "description": {
+                                "text": "Replace with the edit extension function"
+                            },
+                            "artifactChanges": [
+                                {
+                                    "artifactLocation": {
+                                        "uriBaseId": "%SRCROOT%",
+                                        "uri": "app/src/main/java/de/aquato/filme/data/ProviderStorage.kt"
+                                    },
+                                    "replacements": [
+                                        {
+                                            "deletedRegion": {
+                                                "startLine": 41,
+                                                "startColumn": 14,
+                                                "charOffset": 1520,
+                                                "endLine": 41,
+                                                "endColumn": 19,
+                                                "charLength": 5
+                                            },
+                                            "insertedContent": {
+                                                "text": "edit"
+                                            }
+                                        },
+                                        {
+                                            "deletedRegion": {
+                                                "startLine": 41,
+                                                "startColumn": 19,
+                                                "charOffset": 1525,
+                                                "endLine": 41,
+                                                "endColumn": 20,
+                                                "charLength": 1
+                                            },
+                                            "insertedContent": {
+                                                "text": " {"
+                                            }
+                                        },
+                                        {
+                                            "deletedRegion": {
+                                                "startLine": 41,
+                                                "startColumn": 20,
+                                                "charOffset": 1526,
+                                                "endLine": 41,
+                                                "endColumn": 21,
+                                                "charLength": 1
+                                            },
+                                            "insertedContent": {
+                                                "text": ""
+                                            }
+                                        },
+                                        {
+                                            "deletedRegion": {
+                                                "startLine": 41,
+                                                "startColumn": 63,
+                                                "charOffset": 1569,
+                                                "endLine": 41,
+                                                "endColumn": 71,
+                                                "charLength": 8
+                                            },
+                                            "insertedContent": {
+                                                "text": "}"
+                                            }
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ],
+                    "partialFingerprints": {
+                        "sourceContext/v1": "b0c0661777fb80be"
+                    }
+                }
+            ]
+        }
+    ]
+}

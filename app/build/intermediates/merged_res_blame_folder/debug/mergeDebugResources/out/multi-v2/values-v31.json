@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "de.aquato.filme.app-mergeDebugResources-36:/values-v31/values-v31.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\lehmanjo\\.gradle\\caches\\9.6.0\\transforms\\062356d8e6e2978afae1ffbec0e2d8bf\\transformed\\material3\\res\\values-v31\\values-v31.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "77",
+                        "endColumns": "12",
+                        "endOffsets": "5312"
+                    }
+                }
+            ]
+        }
+    ]
+}

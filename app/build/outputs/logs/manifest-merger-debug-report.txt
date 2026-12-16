@@ -1,0 +1,376 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:1:1-17:12
+INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:1:1-17:12
+INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:1:1-17:12
+INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:1:1-17:12
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17bceb8bf721f1069aa9e2995bfabaa2\transformed\coil-compose-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\09f3ec88e379f2dda1717368c867b3eb\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-ripple-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\f72110d5cbd20154eac1cf93f98fde7f\transformed\material3-ripple\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\1a17ec475f57924e29fe6df0670e6cdf\transformed\animation-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\1926406bf1501c06dcf026cc5a5a837e\transformed\material-ripple\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\adf6c2b2eecba17b2d785e7a7c888db9\transformed\animation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\76563d9e88693c6742a361983aa2e55f\transformed\foundation-layout\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\157b50a514a39a3fd1b97db3866f4539\transformed\foundation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\007e6ed327f840238b8708a905d94213\transformed\ui-tooling-data\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\d60b260b25872e5deb4c136e9a386e6d\transformed\ui-unit\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9e62b9e2c71877584d91dbac520c2d67\transformed\ui-graphics\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\709d5c7a371bc0914001c20123564c68\transformed\ui-geometry\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\4d20cd763a6f182fd17d69186b206810\transformed\ui-util\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\af35868a28e872ddd57fced4692f3287\transformed\ui-text\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\2dfb982e00722da075395f08a48266f6\transformed\ui-tooling-preview\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-tooling-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\7086f49628ed2564681b9ac58cee9613\transformed\ui-tooling\AndroidManifest.xml:17:1-28:12
+MERGED from [androidx.compose.material3:material3-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\062356d8e6e2978afae1ffbec0e2d8bf\transformed\material3\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ef398d621138148feb001a3f4ad52d61\transformed\navigationevent-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\19fac39dfd207e8fb58f52ccfbfca8a3\transformed\navigationevent\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\05b2b8fb52c494d037747c7a4bcc6f4c\transformed\runtime-annotation\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\16bd8c4412daac3b7cab9a449e83972d\transformed\runtime-retain\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9f9d692354921db684c291020b92a3fc\transformed\coil-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a82bdc83718bb6c0a5e9285dc3386082\transformed\coil-base-2.7.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\59eb3f180309e2b6cccc2ee062fa555b\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9442322e36d323c037f552bb100b4836\transformed\lifecycle-livedata-core-2.11.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\8a9718db18b9c66cd15226aee68965ec\transformed\autofill-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\104e6bf09de77d0df896562950bcaac4\transformed\window-core\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\973c39d8c224809f9de0bdbd91faaeff\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e8849a58fd66ed488d6a59fe62dc964d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\37315fb7c0396cb9db65847ee091b2ed\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-path:1.1.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bd469050b6fe980772433a62bf839add\transformed\graphics-path-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\8fcb80ae66839e854d4604787b976974\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\d5f27d33bcf8a4cc7901817e137fac7d\transformed\graphics-shapes-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-ktx:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a13dbe64e0c12c3b0b28d3a72fd27419\transformed\core-ktx-1.19.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\5052fb5cf0730e795a3cfea40788ebcf\transformed\lifecycle-runtime\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\13eef447ca7be3f9bb4b14c893c8bb56\transformed\lifecycle-viewmodel\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ae6e99e36f1307503e1d9fc39aef3d21\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\915f31f1bf99b5622a3216ab9de79f66\transformed\savedstate\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ce0ef6e4e098900a630c8d757d76350e\transformed\savedstate-ktx-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-compose-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\3f222a8e6498daaca557da91d0894cbe\transformed\savedstate-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\06acbe635a848c5a8e9d0a42847c5c8c\transformed\runtime\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\aac07c576316604ad923c28825bcb758\transformed\runtime-saveable\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\8410827c0b979c60ac0b2ba9d175e9fa\transformed\lifecycle-runtime-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a026a55acd16e840284cb5eaf4710a34\transformed\lifecycle-viewmodel-ktx-2.11.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\c10788c60f1739265aaccf53e79980ab\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a358639bf586d4a3505871300e5d04b2\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\71c35a42022b450bf9035d90343b5f1c\transformed\material-icons-extended-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\635398f155a2466638e490cd32632303\transformed\material-icons-core-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\cf1f9b44318fe49d58bde63c1cc051e4\transformed\ui\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-ktx:1.13.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9e3235813fdbb25677e4f804e149ec39\transformed\activity-ktx-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\4a8becee2cb291d7ebd5afef8aa2dccf\transformed\activity-1.13.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-compose:1.13.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\937e0df9e1bd5ee076561fb605232231\transformed\activity-compose-1.13.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\28a04619342dce0f4394e4508d328b48\transformed\core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\633c22a9f998a786299ee0ceb30bf128\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e3b8d38ffba4795372512b1511f64a2c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\60033933e45935ad93f6f88a5707f605\transformed\startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ee882798f5584596c478a21c41495ac2\transformed\exifinterface-1.3.7\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\97467b015b1e1d12f0e16864a32f0043\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e86b47ab6f8ea59957c9533c6aeaad15\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a204df59ce135e99444574b6b5583dc5\transformed\tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:2:5-67
+	android:name
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:2:22-64
+application
+ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:3:5-16:19
+INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:3:5-16:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\7086f49628ed2564681b9ac58cee9613\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-tooling-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\7086f49628ed2564681b9ac58cee9613\transformed\ui-tooling\AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:22:5-29:19
+MERGED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e3b8d38ffba4795372512b1511f64a2c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e3b8d38ffba4795372512b1511f64a2c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\60033933e45935ad93f6f88a5707f605\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\60033933e45935ad93f6f88a5707f605\transformed\startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:6:9-35
+	android:label
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:5:9-30
+	android:allowBackup
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:4:9-35
+	android:theme
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:7:9-66
+activity#de.aquato.filme.MainActivity
+ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:8:9-15:20
+	android:exported
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:10:13-36
+	android:name
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:9:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:11:13-14:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:12:17-69
+	android:name
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:12:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:13:17-77
+	android:name
+		ADDED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml:13:27-74
+uses-sdk
+INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17bceb8bf721f1069aa9e2995bfabaa2\transformed\coil-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17bceb8bf721f1069aa9e2995bfabaa2\transformed\coil-compose-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\09f3ec88e379f2dda1717368c867b3eb\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-compose-base:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\09f3ec88e379f2dda1717368c867b3eb\transformed\coil-compose-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-ripple-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\f72110d5cbd20154eac1cf93f98fde7f\transformed\material3-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-ripple-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\f72110d5cbd20154eac1cf93f98fde7f\transformed\material3-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\1a17ec475f57924e29fe6df0670e6cdf\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\1a17ec475f57924e29fe6df0670e6cdf\transformed\animation-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\1926406bf1501c06dcf026cc5a5a837e\transformed\material-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\1926406bf1501c06dcf026cc5a5a837e\transformed\material-ripple\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\adf6c2b2eecba17b2d785e7a7c888db9\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\adf6c2b2eecba17b2d785e7a7c888db9\transformed\animation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\76563d9e88693c6742a361983aa2e55f\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\76563d9e88693c6742a361983aa2e55f\transformed\foundation-layout\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\157b50a514a39a3fd1b97db3866f4539\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\157b50a514a39a3fd1b97db3866f4539\transformed\foundation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\007e6ed327f840238b8708a905d94213\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-data-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\007e6ed327f840238b8708a905d94213\transformed\ui-tooling-data\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\d60b260b25872e5deb4c136e9a386e6d\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\d60b260b25872e5deb4c136e9a386e6d\transformed\ui-unit\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9e62b9e2c71877584d91dbac520c2d67\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9e62b9e2c71877584d91dbac520c2d67\transformed\ui-graphics\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\709d5c7a371bc0914001c20123564c68\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\709d5c7a371bc0914001c20123564c68\transformed\ui-geometry\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\4d20cd763a6f182fd17d69186b206810\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\4d20cd763a6f182fd17d69186b206810\transformed\ui-util\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\af35868a28e872ddd57fced4692f3287\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\af35868a28e872ddd57fced4692f3287\transformed\ui-text\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\2dfb982e00722da075395f08a48266f6\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\2dfb982e00722da075395f08a48266f6\transformed\ui-tooling-preview\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\7086f49628ed2564681b9ac58cee9613\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\7086f49628ed2564681b9ac58cee9613\transformed\ui-tooling\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\062356d8e6e2978afae1ffbec0e2d8bf\transformed\material3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\062356d8e6e2978afae1ffbec0e2d8bf\transformed\material3\AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ef398d621138148feb001a3f4ad52d61\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-compose-android:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ef398d621138148feb001a3f4ad52d61\transformed\navigationevent-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\19fac39dfd207e8fb58f52ccfbfca8a3\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\19fac39dfd207e8fb58f52ccfbfca8a3\transformed\navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\05b2b8fb52c494d037747c7a4bcc6f4c\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\05b2b8fb52c494d037747c7a4bcc6f4c\transformed\runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\16bd8c4412daac3b7cab9a449e83972d\transformed\runtime-retain\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-retain-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\16bd8c4412daac3b7cab9a449e83972d\transformed\runtime-retain\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9f9d692354921db684c291020b92a3fc\transformed\coil-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9f9d692354921db684c291020b92a3fc\transformed\coil-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a82bdc83718bb6c0a5e9285dc3386082\transformed\coil-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [io.coil-kt:coil-base:2.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a82bdc83718bb6c0a5e9285dc3386082\transformed\coil-base-2.7.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\59eb3f180309e2b6cccc2ee062fa555b\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\59eb3f180309e2b6cccc2ee062fa555b\transformed\lifecycle-runtime-ktx\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9442322e36d323c037f552bb100b4836\transformed\lifecycle-livedata-core-2.11.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9442322e36d323c037f552bb100b4836\transformed\lifecycle-livedata-core-2.11.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\8a9718db18b9c66cd15226aee68965ec\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\8a9718db18b9c66cd15226aee68965ec\transformed\autofill-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\104e6bf09de77d0df896562950bcaac4\transformed\window-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window-core-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\104e6bf09de77d0df896562950bcaac4\transformed\window-core\AndroidManifest.xml:5:5-44
+MERGED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\973c39d8c224809f9de0bdbd91faaeff\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.6.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\973c39d8c224809f9de0bdbd91faaeff\transformed\appcompat-resources-1.6.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e8849a58fd66ed488d6a59fe62dc964d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e8849a58fd66ed488d6a59fe62dc964d\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\37315fb7c0396cb9db65847ee091b2ed\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\37315fb7c0396cb9db65847ee091b2ed\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-path:1.1.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bd469050b6fe980772433a62bf839add\transformed\graphics-path-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-path:1.1.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bd469050b6fe980772433a62bf839add\transformed\graphics-path-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\8fcb80ae66839e854d4604787b976974\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\8fcb80ae66839e854d4604787b976974\transformed\customview-poolingcontainer-1.0.0\AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\d5f27d33bcf8a4cc7901817e137fac7d\transformed\graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\d5f27d33bcf8a4cc7901817e137fac7d\transformed\graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a13dbe64e0c12c3b0b28d3a72fd27419\transformed\core-ktx-1.19.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a13dbe64e0c12c3b0b28d3a72fd27419\transformed\core-ktx-1.19.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\5052fb5cf0730e795a3cfea40788ebcf\transformed\lifecycle-runtime\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\5052fb5cf0730e795a3cfea40788ebcf\transformed\lifecycle-runtime\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\13eef447ca7be3f9bb4b14c893c8bb56\transformed\lifecycle-viewmodel\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\13eef447ca7be3f9bb4b14c893c8bb56\transformed\lifecycle-viewmodel\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ae6e99e36f1307503e1d9fc39aef3d21\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ae6e99e36f1307503e1d9fc39aef3d21\transformed\lifecycle-viewmodel-savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\915f31f1bf99b5622a3216ab9de79f66\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\915f31f1bf99b5622a3216ab9de79f66\transformed\savedstate\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ce0ef6e4e098900a630c8d757d76350e\transformed\savedstate-ktx-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ce0ef6e4e098900a630c8d757d76350e\transformed\savedstate-ktx-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\3f222a8e6498daaca557da91d0894cbe\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-compose-android:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\3f222a8e6498daaca557da91d0894cbe\transformed\savedstate-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\06acbe635a848c5a8e9d0a42847c5c8c\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\06acbe635a848c5a8e9d0a42847c5c8c\transformed\runtime\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\aac07c576316604ad923c28825bcb758\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\aac07c576316604ad923c28825bcb758\transformed\runtime-saveable\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\8410827c0b979c60ac0b2ba9d175e9fa\transformed\lifecycle-runtime-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\8410827c0b979c60ac0b2ba9d175e9fa\transformed\lifecycle-runtime-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a026a55acd16e840284cb5eaf4710a34\transformed\lifecycle-viewmodel-ktx-2.11.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a026a55acd16e840284cb5eaf4710a34\transformed\lifecycle-viewmodel-ktx-2.11.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\c10788c60f1739265aaccf53e79980ab\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose-android:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\c10788c60f1739265aaccf53e79980ab\transformed\lifecycle-viewmodel-compose\AndroidManifest.xml:5:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a358639bf586d4a3505871300e5d04b2\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [com.google.accompanist:accompanist-drawablepainter:0.32.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a358639bf586d4a3505871300e5d04b2\transformed\accompanist-drawablepainter-0.32.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\71c35a42022b450bf9035d90343b5f1c\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.7.8] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\71c35a42022b450bf9035d90343b5f1c\transformed\material-icons-extended-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\635398f155a2466638e490cd32632303\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.7.8] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\635398f155a2466638e490cd32632303\transformed\material-icons-core-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\cf1f9b44318fe49d58bde63c1cc051e4\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\cf1f9b44318fe49d58bde63c1cc051e4\transformed\ui\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9e3235813fdbb25677e4f804e149ec39\transformed\activity-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.13.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\9e3235813fdbb25677e4f804e149ec39\transformed\activity-ktx-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\4a8becee2cb291d7ebd5afef8aa2dccf\transformed\activity-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.13.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\4a8becee2cb291d7ebd5afef8aa2dccf\transformed\activity-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\937e0df9e1bd5ee076561fb605232231\transformed\activity-compose-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.13.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\937e0df9e1bd5ee076561fb605232231\transformed\activity-compose-1.13.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\28a04619342dce0f4394e4508d328b48\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\28a04619342dce0f4394e4508d328b48\transformed\core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\633c22a9f998a786299ee0ceb30bf128\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\633c22a9f998a786299ee0ceb30bf128\transformed\annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e3b8d38ffba4795372512b1511f64a2c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e3b8d38ffba4795372512b1511f64a2c\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\60033933e45935ad93f6f88a5707f605\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\60033933e45935ad93f6f88a5707f605\transformed\startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ee882798f5584596c478a21c41495ac2\transformed\exifinterface-1.3.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.7] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\ee882798f5584596c478a21c41495ac2\transformed\exifinterface-1.3.7\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\97467b015b1e1d12f0e16864a32f0043\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\97467b015b1e1d12f0e16864a32f0043\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e86b47ab6f8ea59957c9533c6aeaad15\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e86b47ab6f8ea59957c9533c6aeaad15\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a204df59ce135e99444574b6b5583dc5\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\a204df59ce135e99444574b6b5583dc5\transformed\tracing-1.2.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\lehmanjo\AndroidStudioProjects\Filme-Android-App\app\src\main\AndroidManifest.xml
+activity#androidx.compose.ui.tooling.PreviewActivity
+ADDED from [androidx.compose.ui:ui-tooling-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\7086f49628ed2564681b9ac58cee9613\transformed\ui-tooling\AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\7086f49628ed2564681b9ac58cee9613\transformed\ui-tooling\AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-tooling-android:1.13.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\7086f49628ed2564681b9ac58cee9613\transformed\ui-tooling\AndroidManifest.xml:24:13-71
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\60033933e45935ad93f6f88a5707f605\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\60033933e45935ad93f6f88a5707f605\transformed\startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.7.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\bead57466407f7ab97fe6fa9fe0774df\transformed\emoji2-1.7.0\AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.11.1] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\e69b9c1a263980bc1b8dedb2d4bafa7e\transformed\lifecycle-process-2.11.1\AndroidManifest.xml:30:17-78
+uses-library#androidx.window.extensions
+ADDED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:23:9-25:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:24:13-54
+uses-library#androidx.window.sidecar
+ADDED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:26:9-28:40
+	android:required
+		ADDED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:28:13-37
+	android:name
+		ADDED from [androidx.window:window:1.5.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\34646974fd8614f7c1e809072139c87e\transformed\window-1.5.0\AndroidManifest.xml:27:13-51
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:23:9-81
+permission#de.aquato.filme.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:26:22-94
+uses-permission#de.aquato.filme.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.19.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\17b4ac8dd69f61273fd9b747dc74883f\transformed\core-1.19.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\lehmanjo\.gradle\caches\9.6.0\transforms\db7fd0257c5b7f177724040069bb3989\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

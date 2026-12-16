@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<incidents format="6" by="lint 9.5.3" type="incidents">
+
+    <incident
+        id="AndroidGradlePluginVersion"
+        severity="warning"
+        message="A newer version of Gradle than 9.6.0 is available: 9.9.4">
+        <fix-replace
+            description="Update to 9.9.4"
+            oldString="9.6.0"
+            replacement="9.9.4"
+            priority="0"/>
+        <location
+            file="$HOME/AndroidStudioProjects/Filme-Android-App/gradle/wrapper/gradle-wrapper.properties"
+            line="3"
+            column="17"
+            startOffset="81"
+            endLine="3"
+            endColumn="80"
+            endOffset="144"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `String.toUri` instead?">
+        <fix-replace
+            description="Replace with the toUri extension function"
+            family="Replace with the toUri extension function"
+            robot="true"
+            independent="true"
+            oldString="Uri.parse(it)"
+            replacement="it.toUri()"
+            reformat="value"
+            imports="androidx.core.net.toUri"
+            priority="0">
+            <range
+                file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/de/aquato/filme/MainActivity.kt"
+                startOffset="17931"
+                endOffset="17944"/>
+        </fix-replace>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/de/aquato/filme/MainActivity.kt"
+            line="320"
+            column="89"
+            startOffset="17931"
+            endLine="320"
+            endColumn="102"
+            endOffset="17944"/>
+    </incident>
+
+    <incident
+        id="UseKtx"
+        severity="warning"
+        message="Use the KTX extension function `SharedPreferences.edit` instead?">
+        <fix-composite
+            description="Replace with the edit extension function"
+            family="Replace with the edit extension function"
+            robot="true"
+            independent="true">
+            <fix-replace
+                description="Replace with edit"
+                robot="true"
+                independent="true"
+                oldString="edit("
+                replacement="edit"
+                reformat="value"
+                imports="androidx.core.content.edit"
+                priority="0">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/de/aquato/filme/data/ProviderStorage.kt"
+                    startOffset="1520"
+                    endOffset="1525"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with  {"
+                robot="true"
+                independent="true"
+                oldString=")"
+                replacement=" {"
+                priority="0">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/de/aquato/filme/data/ProviderStorage.kt"
+                    startOffset="1525"
+                    endOffset="1526"/>
+            </fix-replace>
+            <fix-replace
+                description="Delete &quot;.&quot;"
+                robot="true"
+                independent="true"
+                oldString="."
+                replacement=""
+                priority="0">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/de/aquato/filme/data/ProviderStorage.kt"
+                    startOffset="1526"
+                    endOffset="1527"/>
+            </fix-replace>
+            <fix-replace
+                description="Replace with }"
+                robot="true"
+                independent="true"
+                oldString=".apply()"
+                replacement="}"
+                priority="0">
+                <range
+                    file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/de/aquato/filme/data/ProviderStorage.kt"
+                    startOffset="1569"
+                    endOffset="1577"/>
+            </fix-replace>
+        </fix-composite>
+        <location
+            file="${:app*debug*MAIN*sourceProvider*0*javaDir*0}/de/aquato/filme/data/ProviderStorage.kt"
+            line="40"
+            column="9"
+            startOffset="1444"
+            endLine="41"
+            endColumn="20"
+            endOffset="1526"/>
+    </incident>
+
+</incidents>
