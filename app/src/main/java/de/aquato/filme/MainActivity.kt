@@ -1,7 +1,6 @@
 package de.aquato.filme
 
 import android.content.Intent
-import android.net.Uri
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -32,7 +31,6 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil.compose.AsyncImage
-import de.aquato.filme.data.InternetArchiveProvider
 import de.aquato.filme.data.JsonMovieProvider
 import de.aquato.filme.data.Movie
 import de.aquato.filme.data.ProviderConfig
@@ -81,9 +79,6 @@ private fun FilmeApp() {
         scope.launch {
             val found = mutableListOf<Movie>()
             val errors = mutableListOf<String>()
-            runCatching { InternetArchiveProvider.search(query.trim()) }
-                .onSuccess { found.addAll(it) }
-                .onFailure { errors.add("Internet Archive: ${it.message ?: "Unbekannter Fehler"}") }
             activeProviders.forEach { provider ->
                 runCatching { JsonMovieProvider.search(provider, query.trim()) }
                     .onSuccess { found.addAll(it) }
@@ -315,14 +310,10 @@ private fun FilmeApp() {
 
 @Composable
 private fun PosterCard(movie: Movie) {
-    val context = LocalContext.current
     Column(
         Modifier.fillMaxWidth()
             .clip(RoundedCornerShape(16.dp))
             .background(Panel)
-            .clickable(enabled = movie.detailUrl != null) {
-                movie.detailUrl?.let { context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(it))) }
-            }
     ) {
         Box(
             Modifier.fillMaxWidth().height(218.dp)
