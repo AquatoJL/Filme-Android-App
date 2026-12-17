@@ -35,6 +35,7 @@ import de.aquato.filme.data.JsonMovieProvider
 import de.aquato.filme.data.Movie
 import de.aquato.filme.data.ProviderConfig
 import de.aquato.filme.data.ProviderStorage
+import de.aquato.filme.playback.Media3PlayerActivity
 import kotlinx.coroutines.launch
 import java.util.UUID
 
@@ -247,7 +248,28 @@ private fun FilmeApp() {
                                     verticalArrangement = Arrangement.spacedBy(14.dp)
                                 ) {
                                     items(searchResults, key = { "${it.providerName}-${it.id}" }) { movie ->
-                                        PosterCard(movie)
+                                        PosterCard(movie) {
+                                            val provider = providers.firstOrNull {
+                                                it.enabled && it.displayName == movie.providerName
+                                            }
+                                            if (provider == null) {
+                                                searchMessage = "Die Filmquelle ist nicht mehr aktiv."
+                                            } else {
+                                                scope.launch {
+                                                    runCatching { JsonMovieProvider.playbackUrl(provider, movie) }
+                                                        .onSuccess { mediaUrl ->
+                                                            context.startActivity(
+                                                                Intent(context, Media3PlayerActivity::class.java)
+                                                                    .putExtra(Media3PlayerActivity.EXTRA_URL, mediaUrl)
+                                                                    .putExtra(Media3PlayerActivity.EXTRA_TITLE, movie.title)
+                                                            )
+                                                        }
+                                                        .onFailure { error ->
+                                                            searchMessage = "Keine direkte, unterstützte Wiedergabequelle: " + (error.message ?: "Unbekannter Fehler")
+                                                        }
+                                                }
+                                            }
+                                        }
                                     }
                                 }
                             }
@@ -346,11 +368,12 @@ private fun FilmeApp() {
 }
 
 @Composable
-private fun PosterCard(movie: Movie) {
+private fun PosterCard(movie: Movie, onClick: () -> Unit) {
     Column(
         Modifier.fillMaxWidth()
             .clip(RoundedCornerShape(16.dp))
             .background(Panel)
+            .clickable(onClick = onClick)
     ) {
         Box(
             Modifier.fillMaxWidth().height(218.dp)
