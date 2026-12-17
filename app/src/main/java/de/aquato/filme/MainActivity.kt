@@ -17,7 +17,7 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Delete
 import androidx.compose.material.icons.filled.Search
 import androidx.compose.material.icons.filled.Settings
-import androidx.compose.material.icons.filled.Public
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
@@ -56,6 +56,8 @@ private fun FilmeApp() {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var query by remember { mutableStateOf("") }
+    var showPlaybackDialog by remember { mutableStateOf(false) }
+    var directMediaUrl by remember { mutableStateOf("") }
     var selectedTab by remember { mutableIntStateOf(0) }
     var providerUrl by remember { mutableStateOf("") }
     var providerName by remember { mutableStateOf("") }
@@ -108,6 +110,41 @@ private fun FilmeApp() {
             onSurfaceVariant = Muted
         )
     ) {
+        if (showPlaybackDialog) {
+            AlertDialog(
+                onDismissRequest = { showPlaybackDialog = false },
+                title = { Text("Direkte Medienquelle") },
+                text = {
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Text("Hier kannst du eine direkte Medienadresse einfügen, für die du Wiedergaberechte hast. Unterstützt werden MP4, HLS (M3U8) und DASH (MPD). Webseiten und Hoster-Seiten sind keine direkten Medienquellen.")
+                        OutlinedTextField(
+                            value = directMediaUrl,
+                            onValueChange = { directMediaUrl = it },
+                            modifier = Modifier.fillMaxWidth(),
+                            singleLine = true,
+                            label = { Text("HTTPS-Medien-URL") },
+                            placeholder = { Text("https://example.org/video.m3u8") }
+                        )
+                    }
+                },
+                confirmButton = {
+                    TextButton(
+                        enabled = directMediaUrl.isNotBlank(),
+                        onClick = {
+                            context.startActivity(
+                                Intent(context, de.aquato.filme.playback.Media3PlayerActivity::class.java)
+                                    .putExtra(de.aquato.filme.playback.Media3PlayerActivity.EXTRA_URL, directMediaUrl.trim())
+                                    .putExtra(de.aquato.filme.playback.Media3PlayerActivity.EXTRA_TITLE, "Filme")
+                            )
+                            showPlaybackDialog = false
+                        }
+                    ) { Text("Abspielen", color = Accent) }
+                },
+                dismissButton = {
+                    TextButton(onClick = { showPlaybackDialog = false }) { Text("Abbrechen") }
+                }
+            )
+        }
         Scaffold(
             containerColor = Night,
             topBar = {
@@ -119,8 +156,8 @@ private fun FilmeApp() {
                         }
                     },
                     actions = {
-                        IconButton(onClick = { context.startActivity(Intent(context, SourceWebViewActivity::class.java)) }) {
-                            Icon(Icons.Default.Public, contentDescription = "Webquelle öffnen", tint = Color.White)
+                        IconButton(onClick = { showPlaybackDialog = true }) {
+                            Icon(Icons.Default.PlayArrow, contentDescription = "Direkte Medienquelle abspielen", tint = Color.White)
                         }
                         IconButton(onClick = { selectedTab = 1 }) {
                             Icon(Icons.Default.Settings, contentDescription = "Quellen", tint = Color.White)
